@@ -58,3 +58,7 @@ characters survive the deep link.
 - Requires the editor's remote/SSH support to already be set up, including a working
   `ssh <user>@<host>` connection from your machine.
 - Not shown on iOS or Android.
+
+---
+
+Made by [Al-Hassan Abdel-Raouf](https://alhassan.raoufs.me/work/paseo-remote-editor). More Paseo plugins: [Paseo Themes](https://github.com/alhassanaraouf/paseo-themes) · [Paseo ACP Manager](https://github.com/alhassanaraouf/paseo-acp-manager) · [Paseo Command Code Provider](https://github.com/alhassanaraouf/paseo-commandcode-provider). If this one helps, a ⭐ helps others find it.
